@@ -1,0 +1,6 @@
+8 position/power settings, both force directions: max error 1.52e-11
+fitted normalized intercept = 0.313333333, electric prediction = 0.313333333
+optimal half-angle = 54.735610 degrees
+force-only three-setting reconstruction: electric 0.470000, magnetic 0.240000, recoil -0.047750
+fourth reading closure residual = 3.77e-14
+PASS

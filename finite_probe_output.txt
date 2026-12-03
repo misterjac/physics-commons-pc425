@@ -1,0 +1,29 @@
+Force unit I0/(c k^2); two-wave u=1/sqrt(3).
+Silica material model at 1.064 um: n=1.449630990
+two-wave, transparent silica, analytic limit (F/F_D-1)/x^2 = -0.11388337
+  x=0.02  F/F_D-1=-4.55501202e-05  scaled=-0.1138753  tail/F_D<7.10e-37
+  x=0.10  F/F_D-1=-1.13682664e-03  scaled=-0.1136827  tail/F_D<2.17e-26
+  x=0.30  F/F_D-1=-1.00943920e-02  scaled=-0.1121599  tail/F_D<3.23e-19
+  x=0.60  F/F_D-1=-3.88895076e-02  scaled=-0.1080264  tail/F_D<1.41e-14
+two-wave, absorbing model, analytic limit (F/F_D-1)/x^2 = +0.11759320
+  x=0.02  F/F_D-1=+4.70314743e-05  scaled=+0.1175787  tail/F_D<4.44e-42
+  x=0.10  F/F_D-1=+1.17025095e-03  scaled=+0.1170251  tail/F_D<1.69e-29
+  x=0.30  F/F_D-1=+9.75759715e-03  scaled=+0.1084177  tail/F_D<6.52e-21
+  x=0.60  F/F_D-1=+2.52019878e-02  scaled=+0.0700055  tail/F_D<1.89e-15
+three-wave, transparent silica, analytic limit (F/F_D-1)/x^2 = -0.11388337
+  x=0.02  F/F_D-1=-4.55495439e-05  scaled=-0.1138739  tail/F_D<1.09e-36
+  x=0.10  F/F_D-1=-1.13646738e-03  scaled=-0.1136467  tail/F_D<3.34e-26
+  x=0.30  F/F_D-1=-1.00659032e-02  scaled=-0.1118434  tail/F_D<4.97e-19
+  x=0.60  F/F_D-1=-3.84582714e-02  scaled=-0.1068285  tail/F_D<2.17e-14
+three-wave, absorbing model, analytic limit (F/F_D-1)/x^2 = +0.17638979
+  x=0.02  F/F_D-1=+7.05469805e-05  scaled=+0.1763675  tail/F_D<6.84e-42
+  x=0.10  F/F_D-1=+1.75576077e-03  scaled=+0.1755761  tail/F_D<2.60e-29
+  x=0.30  F/F_D-1=+1.47667632e-02  scaled=+0.1640751  tail/F_D<1.00e-20
+  x=0.60  F/F_D-1=+4.12736855e-02  scaled=+0.1146491  tail/F_D<2.91e-15
+general node: dipole/quadrupole recoil tensor residual 1.35e-15
+complex generic: dipole/quadrupole recoil tensor residual 2.78e-16
+Im(epsilon)=0.05 x^3: scaled correction -0.0890466, limiting value -0.0890666
+Im(epsilon)=1 x^3: scaled correction +0.0478637, limiting value +0.0478676
+Im(epsilon)=20 x^3: scaled correction +0.1129142, limiting value +0.1129396
+single-wave absolute optical theorem error 3.47e-18, radiation pressure error 3.47e-18
+50 nm silica radius, lambda=1064 nm, I0=1e9 W/m^2: x=0.295262, F_D=14.76258 aN, full F=14.61816 aN, change=-0.97826%

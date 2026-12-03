@@ -1,0 +1,11 @@
+Thermal rms widths: 26.252 nm, 16.494 mm/s
+One recoiling photon's speed: 9.836 mm/s
+Moment bound W_node <= 0.123842; flux ratios node <= 0.198537, antinode >= 2.337402
+Expected half-difference: 2.839 mm/s; TOF shift 0.284 um
+Single-shot rms 17.794 mm/s; normalized half-difference SE 0.04431
+Node separation after 0.08 systematic reserve: 16.28 forecast standard errors
+Bloch test sign -1, drive 0.2: emitted 0.063230, abs(impulse - s*u*photons) 1.71e-13
+Bloch test sign +1, drive 0.2: emitted 0.063230, abs(impulse - s*u*photons) 1.30e-13
+Bloch test sign -1, drive 1.5: emitted 1.345569, abs(impulse - s*u*photons) 3.82e-12
+Bloch test sign +1, drive 1.5: emitted 1.345569, abs(impulse - s*u*photons) 2.71e-12
+PASS

@@ -1,0 +1,6 @@
+Microwave double-Doppler ratio 1.2957, first-order uncertainty <= 0.03444
+Microwave double-Doppler ratio 1.2939, first-order uncertainty <= 0.05185
+Optical TM: xi=2.78 um, P=19.0 mW, dipole/flux=1.00399, separation=0.099 recoils, 0.033 published uncertainty units
+Optical TM: xi=2.78 um, P=10.5 mW, dipole/flux=1.00399, separation=0.091 recoils, 0.046 published uncertainty units
+Optical TM: xi=0.67 um, P=19.0 mW, dipole/flux=1.06866, separation=0.835 recoils, 0.418 published uncertainty units
+Optical TM: xi=0.67 um, P=10.5 mW, dipole/flux=1.06866, separation=0.707 recoils, 0.707 published uncertainty units
